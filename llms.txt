@@ -1,0 +1,23 @@
+# GBM Tecnologia
+
+> Produtos com inteligência artificial do zero à produção, de Gabriel Braga, engenheiro de software em Belo Horizonte (MG). Criação de produtos, IA e automações e consultoria em IA, com seis marcas próprias no ar.
+
+## Fatos essenciais
+
+- Site: https://gbmtec.com.br/ · Contato: gabriel@gbmtec.com.br · WhatsApp: +55 31 98427-5220.
+- Quem opera: GBM Tecnologia LTDA, CNPJ 68.727.144/0001-88, Belo Horizonte, MG - Brasil.
+- Serviços: criação de produtos (app ou sistema web com IA, back-end, cobrança, deploy e operação depois do lançamento), IA e automações (agentes, integrações e LLMs locais) e consultoria em IA (arquitetura, escolha de modelos e revisão de código).
+- Método: entender o problema, desenhar a solução, construir com IA (Claude, Claude Code, Codex e LLMs locais) com revisão humana e publicar e operar.
+
+## Marcas no ar
+
+- [Gabaritei](https://gabaritei.com.br/): estudo para concursos públicos com IA.
+- [UpUai Cloud](https://upuai.com.br/): nuvem brasileira para publicar aplicações, bancos de dados e domínios.
+- [Petalia](https://petalia.com.br/): decants de perfumes importados.
+- [Estilia](https://estilia.com.br/): consultoria de imagem com IA.
+- [Saiph TI](https://saiphti.com.br/): datacenters próprios em Belo Horizonte, Contagem e Recife.
+- [TAI](https://taitecnologia.com/): agentes de IA e automação de processos.
+
+## Páginas
+
+- [Início](https://gbmtec.com.br/): marcas, serviços, método e trajetória de Gabriel Braga. O site tem uma página só.
