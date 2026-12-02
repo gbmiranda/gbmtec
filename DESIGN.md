@@ -103,7 +103,7 @@ components:
 
 A Hoffmann / Wiener Werkstatte showroom for one engineer's work: gallery-white walls, lacquer-black rules, hammered-silver hairlines, and nothing round. Every region of the page is a ruled square cell, and every control is a cell that fills solid black when it is active. The page is drawn, not decorated: the structure is the ornament.
 
-The only saturated color in the room is the real product screenshots (Gabaritei, UpUai, Petalia, Estilia, Saiph TI, TAI) shown in framed windows. The chrome stays achromatic so the shipped work reads as the proof. Density is calm and gallery-like: large vertical rests, small letterspaced capitals for labels, a quiet grotesk for reading. Dark mode inverts to lacquer black with light rules, same geometry.
+The only saturated color in the room is the real product screenshots (Gabaritei, UpUai, Petalia, Estilia, Salvabox, Invigil, Saiph TI, TAI) shown in framed windows. The chrome stays achromatic so the shipped work reads as the proof. Density is calm and gallery-like: large vertical rests, small letterspaced capitals for labels, a quiet grotesk for reading. Dark mode inverts to lacquer black with light rules, same geometry.
 
 The build rejects the dark neon developer portfolio and the white SaaS template of a headline over a row of rounded cards.
 
@@ -155,7 +155,7 @@ A restrained achromatic palette: warm gallery off-white, one lacquer black, and 
 
 ## Layout
 
-A centered container of 1320px plus a fluid gutter (`clamp(16px, 4vw, 48px)`), with section rest of `clamp(60px, 9vw, 120px)`. The sticky top bar is 64px of ruled cells. Grids are lattices: a container painted lacquer black with `gap: 1px` and cell backgrounds laid on top, so the gaps read as 1px rules. Observed lattices: project windows (2 columns, 3 from 1000px), services (3 from 1000px), method steps (4 from 900px), tools (2 from 560px, 3 from 980px).
+A centered container of 1320px plus a fluid gutter (`clamp(16px, 4vw, 48px)`), with section rest of `clamp(60px, 9vw, 120px)`. The sticky top bar is 64px of ruled cells. Grids are lattices: a container painted lacquer black with `gap: 1px` and cell backgrounds laid on top, so the gaps read as 1px rules. Observed lattices: project windows (2 columns, 4 from 1200px), services (3 from 1000px), method steps (4 from 900px), tools (2 from 560px, 3 from 980px).
 
 Section headers are two-up (5fr / 7fr at 900px) or "lateral" (4fr / 8fr at 960px, sticky title left, body right) with a black rule that draws left to right once on reveal. Product rows and timeline entries are ruled lists (4-column grid at 960px, 150px date column at 760px). Mobile-first: below 860px the nav collapses into a Menu cell and a vertical list of full-width cells (56px minimum). Print keeps only the career timeline.
 
@@ -216,4 +216,4 @@ A drawing-sheet title block: a 1px bordered Paper White box with a label header 
 
 ## Not canonized
 
-Small tagline lines under service titles and the "Em construção" label use a letterspaced Josefin caps style in Slate Gray; they are local to those blocks and are not a general eyebrow or kicker pattern for new surfaces.
+Small tagline lines under service titles use a letterspaced Josefin caps style in Slate Gray; they are local to those blocks and are not a general eyebrow or kicker pattern for new surfaces.
