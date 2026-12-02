@@ -102,7 +102,7 @@ h1{
 
 /* Janelas: furos na parede, cada um dá para um projeto no ar, com passe-partout */
 .janelas{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta);background:var(--tinta)}
-@media (min-width:1000px){.janelas{grid-template-columns:repeat(3,1fr)}.janela__vidro{aspect-ratio:3/2}}
+@media (min-width:1200px){.janelas{grid-template-columns:repeat(4,1fr)}.janela__vidro{aspect-ratio:3/2}}
 .janelas li{min-width:0;background:var(--fundo)}
 .janela{display:block;color:inherit;text-decoration:none}
 .janela__vidro{display:block;aspect-ratio:4/3;padding:14px;background:var(--fundo)}
@@ -166,6 +166,8 @@ h2{font:300 clamp(1.8rem,3.6vw,2.9rem)/1.08 var(--f-titulo);letter-spacing:.06em
 .logo--upuai{--m:url(/assets/logo/marcas/upuai.svg);--r:4.355;--h:28px}
 .logo--petalia{--m:url(/assets/logo/marcas/petalia.svg);--r:2.737;--h:35px}
 .logo--estilia{--m:url(/assets/logo/marcas/estilia.svg);--r:3.304;--h:32px}
+.logo--salvabox{--m:url(/assets/logo/marcas/salvabox.svg);--r:6.2248;--h:24px}
+.logo--invigil{--m:url(/assets/logo/marcas/invigil.svg);--r:5.505;--h:28px}
 .logo--saiph{--m:url(/assets/logo/marcas/saiph.svg);--r:4.233;--h:28px}
 .logo--tai{--m:url(/assets/logo/marcas/tai.svg);--r:2.405;--h:37px}
 .linha__estado{display:inline-flex;align-items:center;gap:10px;font:600 .78rem/1 var(--f-titulo);letter-spacing:.18em;text-transform:uppercase}
@@ -175,7 +177,6 @@ h2{font:300 clamp(1.8rem,3.6vw,2.9rem)/1.08 var(--f-titulo);letter-spacing:.06em
   .linha{grid-template-columns:2.2fr 5fr 3fr 1.3fr;align-items:start}
   .linha__estado{justify-self:end}
 }
-.bloco__rodape{margin-top:clamp(32px,4vw,52px);display:grid;gap:16px}
 .lista-fina{display:grid;gap:12px;max-width:80ch}
 .lista-fina li{display:grid;gap:2px 24px;color:var(--suave);font-size:.98rem}
 .lista-fina b{color:var(--tinta);font:600 .8rem/1.5 var(--f-titulo);letter-spacing:.16em;text-transform:uppercase}
