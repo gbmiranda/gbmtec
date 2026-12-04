@@ -48,6 +48,14 @@ http {
 
         # HTML sempre revalidado; imagens, logos e fontes com cache longo; CSS e JS com cache curto.
         # Só `expires` aqui: add_header dentro de location apagaria os cabeçalhos de segurança acima.
+        location = /privacidade {
+            try_files /privacidade.html =404;
+            expires -1;
+        }
+        location = /termos {
+            try_files /termos.html =404;
+            expires -1;
+        }
         location / {
             try_files $uri $uri/ =404;
             expires -1;

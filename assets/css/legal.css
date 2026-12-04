@@ -1,0 +1,17 @@
+/* Leitura das páginas legais; cores, fontes, cabeçalho e rodapé vêm de site.css. */
+.legal{max-width:calc(860px + var(--gut)*2);margin:0 auto;padding:clamp(48px,8vw,96px) var(--gut)}
+.legal__cabeca{padding-bottom:32px;border-bottom:1px solid var(--tinta)}
+.legal h1{max-width:none;font-size:clamp(2.2rem,6vw,4.5rem);overflow-wrap:break-word}
+.legal__cabeca p{margin-top:24px;color:var(--suave)}
+.legal section{padding-top:36px}
+.legal h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2}
+.legal section p,.legal ul{margin-top:16px}
+.legal ul{padding-left:1.3em;list-style-type:square}
+.legal li+li{margin-top:10px}
+.legal a{overflow-wrap:anywhere;text-underline-offset:.2em}
+@media print{
+  .legal{max-width:none;padding:0}
+  .legal h1{font-size:28pt}
+  .legal h2{break-after:avoid;font-size:16pt}
+  .legal section{padding-top:18pt}
+}
