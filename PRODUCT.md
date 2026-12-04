@@ -38,7 +38,7 @@ Trabalha com Claude, Codex e copilotos avançados no dia a dia (dito no próprio
 - Infra: Go, Kubernetes (K3s), Helm, ArgoCD (UpUai Cloud).
 - Pagamentos e e-mail em produto: Asaas (cartão e Pix), AbacatePay, Resend.
 - Sem preços publicados para os serviços da GBM; o VendoSites exibe o preço confirmado na sua home. Sem depoimentos de clientes.
-- Contato decidido pelo Gabriel (27/10/2026): WhatsApp corporativo +55 31 98427-5220 (o mesmo do site da UpUai), sem formulário; e-mail gabriel@gbmtec.com.br (caixa ainda a criar).
+- Contato decidido pelo Gabriel (27/10/2026): WhatsApp corporativo +55 31 98427-5220 (o mesmo do site da UpUai), sem formulário; e-mail contato@gbmtec.com.br (caixa ainda a criar). Em 04/12/2026 ele decidiu que o e-mail visível ao público é sempre o `contato@`.
 - Os dois projetos antes apresentados como "em construção" saíram do site a pedido do Gabriel em 01/12/2026.
 - Salvabox e Invigil entraram no site a pedido do Gabriel em 01/12/2026: produtos da GBM Tecnologia LTDA, com HTTP 200 e prints das homes nessa data.
 - VendoSites incluído a pedido do Gabriel em 01/12/2026 como produto da GBM Tecnologia LTDA.
